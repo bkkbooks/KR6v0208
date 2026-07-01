@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0208/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 高洛周七十人等造像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0009.xml
+    old_id: I01n0009
+hash: sha256:0688a4453c567dde504f41e7d36c4f535d8f0cc3b5b039a5ecd15e42bcb7f896

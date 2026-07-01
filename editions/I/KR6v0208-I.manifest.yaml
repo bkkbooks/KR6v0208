@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6v0208/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0208/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 高洛周七十人等造像記
+  identifiers:
+    krp: KR6v0208
+    cbeta: I01n0009
+    cbeta_old_id: I01n0009
+    authorityid: CA0008144
+    json_key: I0009
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0009.xml
+    old_id: I01n0009
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0208_000-I.yaml, hash: 'sha256:0688a4453c567dde504f41e7d36c4f535d8f0cc3b5b039a5ecd15e42bcb7f896'}
+  - {seq: 1, filename: KR6v0208_001-I.yaml, hash: 'sha256:ba40653e25ee6e3cb9368e4a14231d9a9fcea301074b3cc23a95d32b317993f6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0208_000-I.markers.yaml, hash: 'sha256:4f503c1fed4414997a88a0f24838022786b5eeb889e03f0f1eb6a01f69c7c639'}
+  - {seq: 1, role: markers, filename: assets/KR6v0208_001-I.markers.yaml, hash: 'sha256:3b57a0b129c602b532cab5efb706fee1e9d84a7ff0e3083106fe2b15fb02879c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0208_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 440
+  label: 高洛周七十人等造像記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0208_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0208_I_001-mulu-2
+    span:
+    - body
+    - 52
+    - 52
+  label: 之二　碑陰
+  type: mulu
+  level: 1
+hash: sha256:fb17c9b2a1ca278706cbe7396eb15427c81a22ce08d71a52acdbe59503ebdc8f
