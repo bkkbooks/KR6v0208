@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0208_000.yaml, hash: 'sha256:0688a4453c567dde504f41e7d36c4f535d8f0cc3b5b039a5ecd15e42bcb7f896'}
-  - {seq: 1, filename: KR6v0208_001.yaml, hash: 'sha256:bae75b6ecad74b5a0df753a02f8c3beacd02f744b3236d6ad6bcf06bba8000ea'}
+  - {seq: 1, filename: KR6v0208_001.yaml, hash: 'sha256:ba40653e25ee6e3cb9368e4a14231d9a9fcea301074b3cc23a95d32b317993f6'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0208_001.markers.yaml, hash: 'sha256:b4d6afbffe3cdec8f7ad480797fae8a8bbdfd5e51195e5f2f77fe18f9b0cac3a'}
+  - {seq: 0, role: markers, filename: assets/KR6v0208_000.markers.yaml, hash: 'sha256:7a2b6d5acd630e6423ff858f8229718974dcf169a25a90a9a7da4339b7d9a35f'}
+  - {seq: 1, role: markers, filename: assets/KR6v0208_001.markers.yaml, hash: 'sha256:50b4f5ba99d7e5e0b545b53846fe797e0851950f8df4ad9b523b359b50cf5f70'}
 table_of_contents:
 - ref:
     seq: 1
@@ -56,7 +57,4 @@ table_of_contents:
   label: 之二　碑陰
   type: mulu
   level: 1
-hash: sha256:bf5ad7a90126c7ea9c228abf76ed3d88734a93536f45dd48bdce3a7998c9507a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3bec667a52bd427ee67d5c97b6a918965e217e8bd57d6fd0c19aaf7f544f8685
